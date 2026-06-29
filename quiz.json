@@ -1,0 +1,26 @@
+[
+  {
+    "q": "W którym roku opublikowano pierwszą wersję Pythona?",
+    "a": 1986,
+    "b": 1991,
+    "c": 1995,
+    "d": 2000,
+    "ca": "b"
+  },
+  {
+    "q": "Którą planetą od słońca jest Ziemia?",
+    "a": 1,
+    "b": 2,
+    "c": 3,
+    "d": 4,
+    "ca": "c"
+  },
+  {
+    "q": "Który aktor jako pierwszy wcielił się w rolę James'a Bonda?",
+    "a": "Sean Connery",
+    "b": "Roger Moore",
+    "c": "Timothy Dalton",
+    "d": "Pierce Brosnan",
+    "ca": "a"
+  }
+]
